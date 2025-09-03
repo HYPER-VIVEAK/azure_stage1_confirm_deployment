@@ -1,0 +1,48 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "IotHubs_iothub_v_connectionString": {
+            "value": null
+        },
+        "IotHubs_iothub_v_containerName": {
+            "value": null
+        },
+        "sites_functions121_name": {
+            "value": null
+        },
+        "IotHubs_iothub_v_name": {
+            "value": null
+        },
+        "serverfarms_ASP_IOT_a229_name": {
+            "value": null
+        },
+        "serverfarms_ASP_IOT_a2f7_name": {
+            "value": null
+        },
+        "components_function__name": {
+            "value": null
+        },
+        "storageAccounts_iot88d8_name": {
+            "value": null
+        },
+        "storageAccounts_iota5ac_name": {
+            "value": null
+        },
+        "components_functions121_name": {
+            "value": null
+        },
+        "storageAccounts_iota5aac_name": {
+            "value": null
+        },
+        "namespaces_namespace_iot_name": {
+            "value": null
+        },
+        "actionGroups_Application_Insights_Smart_Detection_name": {
+            "value": null
+        },
+        "workspaces_DefaultWorkspace_9831bb1d_fb02_4be8_a405_1443569adc3c_CCAN_externalid": {
+            "value": null
+        }
+    }
+}
